@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADK Software Solutions - High-Performance Digital Engines</title>
+    <meta name="description" content="We design, build, and deploy high-concurrency backend architectures, secure enterprise systems, and native mobile applications.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="assets/logo.png" alt="ADK Software Solutions Logo" class="logo-img" id="logo-img">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#tech">Tech Stack</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-content reveal">
+            <h1 class="hero-title">Engineering <span class="gradient-text">High-Performance</span> Digital Engines.</h1>
+            <p class="hero-subtitle">We design, build, and deploy high-concurrency backend architectures, secure enterprise systems, and native mobile applications. No templates. No shortcuts. Just production-ready software engineered for scale.</p>
+            <div class="hero-ctas">
+                <a href="#contact" class="btn btn-primary">Request a Technical Demo</a>
+                <a href="#tech" class="btn btn-secondary">View Our Stack</a>
+            </div>
+        </div>
+        <div class="hero-bg-glow"></div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container reveal">
+            <h2 class="section-title">Technical Expertise. Enterprise Execution.</h2>
+            <div class="about-content">
+                <p>At ADK Software Solutions, we bridge the gap between complex operational bottlenecks and seamless, scalable software. Founded by full-stack engineer Arikarran, our agency operates on a singular principle: code must be fast, architecture must be secure, and user experiences must be flawless.</p>
+                <p>We don't just build websites; we engineer custom software infrastructure. From high-speed API frameworks that power business workflows to real-time mobile environments that sync data across thousands of concurrent devices, we deliver the technical backbone your business needs to scale safely.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Services -->
+    <section class="services section" id="services">
+        <div class="container reveal">
+            <h2 class="section-title">Our Core Capabilities</h2>
+            <div class="bento-grid">
+                
+                <!-- Service 1 -->
+                <div class="bento-card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Full-Stack Backend Engineering</h3>
+                    <p>We architect robust, high-speed API frameworks and server-side logic using Python (FastAPI) and Java. Our backends are optimized for low latency, high throughput, and seamless third-party data integrations.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bento-card">
+                    <div class="card-icon">📱</div>
+                    <h3>Native Mobile App Development</h3>
+                    <p>We build responsive, fluid, and high-performance mobile ecosystems utilizing native Kotlin and Android Studio. Our apps are built to leverage hardware efficiently, ensuring smooth UI performance and long-term stability.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bento-card">
+                    <div class="card-icon">🔄</div>
+                    <h3>Real-Time Data Ecosystems</h3>
+                    <p>We design complex database schemas and real-time state synchronization engines using Google Firestore. We specialize in building reactive systems that update data instantly across multi-device networks without conflicts.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bento-card">
+                    <div class="card-icon">🔒</div>
+                    <h3>Enterprise Security & Automation</h3>
+                    <p>Security is never an afterthought. We implement strict multi-factor authentication (2FA) protocols, automated desktop deployment scripts, and bulletproof server-side business logic to protect your operational data.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies / Featured Work -->
+    <section class="work section" id="work">
+        <div class="container reveal">
+            <h2 class="section-title">Engineered Solutions in Action</h2>
+            <div class="bento-grid work-grid">
+                
+                <!-- Project 1 -->
+                <div class="bento-card work-card">
+                    <div class="work-content">
+                        <span class="project-tag">Real-Time Ticketing</span>
+                        <h3>Real-Time Ticketing & Reservation Engine</h3>
+                        <h4>The Challenge:</h4>
+                        <p>Building a multi-platform ticketing system where seats must lock instantly across thousands of concurrent users to prevent double-booking, paired with immediate automated operational logic.</p>
+                        <h4>The Solution:</h4>
+                        <p>Developed a native Kotlin mobile application backed by an optimized Google Firestore database layout. Implemented reactive real-time listeners for instant, conflict-free seat state locking alongside programmatic, automated refund logic to handle cancellations seamlessly.</p>
+                        <div class="tech-tags">
+                            <span>Kotlin</span>
+                            <span>Android Studio</span>
+                            <span>Google Firestore</span>
+                            <span>Cloud Functions</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bento-card work-card">
+                    <div class="work-content">
+                        <span class="project-tag">Secure POS</span>
+                        <h3>Secure Restaurant Point of Sale (POS) Framework</h3>
+                        <h4>The Challenge:</h4>
+                        <p>Creating a highly reliable, low-friction desktop and web POS environment for fast-paced commercial spaces that demands uncompromising data security and automated startup workflows.</p>
+                        <h4>The Solution:</h4>
+                        <p>Engineered a full-stack POS application powered by a high-speed Python (FastAPI) backend. Integrated advanced multi-factor authentication (2FA) for secure staff access control, paired with customized local scripts that fully automate secure browser initialization and environment setup upon hardware launch.</p>
+                        <div class="tech-tags">
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>SQLite/PostgreSQL</span>
+                            <span>Automated Scripting</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section class="tech section" id="tech">
+        <div class="container reveal">
+            <h2 class="section-title">Tools We Trust for Scale</h2>
+            <div class="tech-grid">
+                <div class="tech-category">
+                    <h3>Backend</h3>
+                    <div class="tech-items">
+                        <span class="tech-item">Python (FastAPI)</span>
+                        <span class="tech-item">Java</span>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3>Mobile</h3>
+                    <div class="tech-items">
+                        <span class="tech-item">Kotlin</span>
+                        <span class="tech-item">Android Studio</span>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3>Data & Analytics</h3>
+                    <div class="tech-items">
+                        <span class="tech-item">R (Shiny)</span>
+                        <span class="tech-item">Google Firestore</span>
+                    </div>
+                </div>
+                <div class="tech-category">
+                    <h3>Frontend & Styling</h3>
+                    <div class="tech-items">
+                        <span class="tech-item">React / Next.js</span>
+                        <span class="tech-item">Tailwind CSS</span>
+                        <span class="tech-item">Vanilla HTML/CSS/JS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer class="footer" id="contact">
+        <div class="container reveal">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <h2 class="footer-title">Ready to Accelerate Your Development Pipeline?</h2>
+                    <p>Whether you are a digital agency seeking a reliable white-label engineering partner to handle complex client briefs, or a business ready to automate your operations with secure custom software, ADK Software Solutions is ready to deliver.</p>
+                    <p>Let’s review your technical requirements. Schedule a brief, 10-minute technical consultation to see how we can support your next sprint.</p>
+                    
+                    <a href="mailto:contact@adksoftware.com" class="btn btn-primary mt-4">Schedule a Consultation</a>
+                </div>
+                
+                <div class="footer-info bento-card">
+                    <h3>Contact Information</h3>
+                    <ul class="contact-list">
+                        <li><strong>Email:</strong> <a href="mailto:contact@adksoftware.com">contact@adksoftware.com</a></li>
+                        <li><strong>Technical Portfolio:</strong> <a href="https://github.com/yourgithub" target="_blank">View GitHub</a></li>
+                        <li><strong>Location:</strong> Sri Lanka</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 ADK Software Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
